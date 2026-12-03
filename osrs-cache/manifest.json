@@ -11,17 +11,17 @@
       "minor": null
     }
   ],
-  "diskZipSha256": "8aa647fb74e11e8cdf6ddf795ab523e18bddbb566895476809049d84303bfba9",
-  "diskZipBytes": 14404805,
-  "size": 14404805,
-  "fetchedAt": "2026-11-27T12:22:14.312Z",
+  "diskZipSha256": "009af30c05120dee611f62eb5805b7b6676ad9972d5732083f29a549f8c3170c",
+  "diskZipBytes": 18692876,
+  "size": 18692876,
+  "fetchedAt": "2026-12-03T16:17:50.876Z",
   "source": "https://archive.openrs2.org/caches/runescape/2772",
   "trimmed": true,
-  "trimmedAt": "2026-11-27T12:22:33.579Z",
+  "trimmedAt": "2026-12-03T16:18:27.008Z",
   "trimmedFromSha256": "c7ee7ba49204e62d1d6bddf9f363a456027989f739fdf633d511a102eca826c9",
   "trimmedFromBytes": 212842727,
-  "trimTraceCount": 9950,
-  "traceSpecHash": "1eade05e9379c9aafad738caa8a3bce512aecb950bbe131ba56f31bd3232e4e9",
+  "trimTraceCount": 11207,
+  "traceSpecHash": "2921185512ba99d8d24cedf19761c2eb4f6a6eab3227c20caf04410ddd4db240",
   "containerCompressions": [
     "none",
     "gzip"

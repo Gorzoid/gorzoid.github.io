@@ -36,7 +36,7 @@ SOFTWARE.
 --------------------------------------------------------------------------------
 
 ================================================================================
-PORTED AND VENDORED MATERIAL (30)
+PORTED AND VENDORED MATERIAL (32)
 ================================================================================
 
 Code and data adapted into this project, and the statement covering game
@@ -657,7 +657,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 --------------------------------------------------------------------------------
 
 Tile Packs, by TrevorMDev
-Source:  https://github.com/TrevorMDev/tile-packs/tree/fa48c15408c9dc86f1739c8d6def18d7a2fb19a6
+Source:  https://github.com/TrevorMDev/tile-packs/tree/3f3f87c7d7b96e20cec644294314d732fdb01b77
 License: BSD-2-Clause
 
 BSD 2-Clause License
@@ -734,6 +734,25 @@ and related and neighboring rights to this software to the public domain
 worldwide. This software is distributed without any warranty.
 
 See <http://creativecommons.org/publicdomain/zero/1.0/>.
+
+--------------------------------------------------------------------------------
+
+Simple Icons: the GitHub mark
+Source:  https://github.com/simple-icons/simple-icons/tree/801eaab5b70f4933137069397ebbd2ce5f9ad56e
+License: CC0-1.0
+
+https://creativecommons.org/publicdomain/zero/1.0/
+
+--------------------------------------------------------------------------------
+
+Discord mark
+Source:  https://discord.com/branding
+License: Trademark of Discord Inc.; not licensed by this project
+
+The Discord logo is a trademark of Discord Inc. The pixel mark in this build is reduced
+from it and used only to link to the Scim.GG community server. It is not covered by
+this project's license, and its use implies no affiliation with or endorsement by
+Discord Inc.
 
 --------------------------------------------------------------------------------
 
